@@ -1,5 +1,11 @@
 This page contains the full release history for QuickSplit from initial release to present.
 
+# Version 12.1.5.0
+
+- Fixed an issue that could sometimes place two items into the same slot when splitting a stack
+- Added localization support for the status messages that appear in the chat window
+- Updated TOC for Retail 12.1.7 (PTR)
+
 # Version 12.1.0.2
 
 - Added support for Classic game variants
